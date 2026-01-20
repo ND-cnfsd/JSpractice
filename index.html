@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function onPageLoad() {
+        alert('Welcome to my page!');
+    }
+    function colorChange1() {
+        document.getElementById("P1").style.backgroundColor = "red";
+        document.getElementById("P3").style.backgroundColor= "blue";
+    }
+    function doubleClickAlert() {
+        alert('You double clicked the 2nd paragraph!');
+    }
+    function colorChange2() {
+        document.getElementById("P4").style.backgroundColor = "yellow";
+    }
+</script>
+<style>
+    body {
+        font-size:large;
+        text-align: justify;
+    }
+    h1 {
+        margin-left: 50px;
+        margin-top: 10%;
+    }
+    p {
+        margin: 30px 75px;
+    }
+</style>
+<body onload="onPageLoad()"; onresize="colorChange2()">
+    <h1>Maybe a webpage heading?</h1>
+    <p id="P1" onmouseover="colorChange1()">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris tincidunt nisl eu risus vehicula luctus. Nullam sed enim tortor. Ut vitae suscipit risus, in egestas felis. Praesent pretium quam turpis, a accumsan felis tincidunt eget. In iaculis lorem ac mauris dignissim accumsan. Duis elementum posuere luctus. Fusce est mauris, ullamcorper id ex ac, convallis varius felis. Sed dignissim id massa convallis tempus. Etiam ac dictum urna. Curabitur justo quam, vulputate et cursus non, feugiat quis ipsum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+    <p id="P2" ondblclick="doubleClickAlert()">Sed dui leo, pharetra non metus vestibulum, ullamcorper bibendum leo. Nam ac enim fringilla, viverra velit sit amet, scelerisque velit. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean consectetur felis enim, lobortis auctor elit tristique eget. Integer sit amet nibh quis massa venenatis suscipit non quis risus. Etiam dignissim mauris orci, sed porta velit placerat in. Nulla porta justo ac risus ultrices tincidunt. Aenean egestas nulla eu maximus finibus. Etiam posuere enim massa, vitae tempus quam vehicula in. Nunc luctus mi quis aliquet imperdiet.</p>
+    <p id="P3">Nulla facilisi. Pellentesque feugiat dapibus magna, ac egestas justo hendrerit eu. Ut urna leo, vehicula ut accumsan nec, efficitur a tortor. Proin vitae ipsum eros. Morbi semper urna sed metus facilisis ultrices. Aenean id nibh sed dui consequat imperdiet at ut lorem. Proin vestibulum euismod dapibus. Suspendisse vel turpis nec ipsum eleifend commodo. Nullam eu commodo turpis. Vivamus fermentum placerat ante eu tristique. Vestibulum vel diam id metus sodales vestibulum sed sit amet orci. Sed non velit efficitur, venenatis nibh in, congue quam.</p>
+    <p id="P4">Nulla vel ex ut ligula pharetra commodo eget eu sapien. Maecenas hendrerit nec dui et tristique. Cras porta, justo sit amet lacinia convallis, mi ipsum pellentesque turpis, non faucibus neque nisl ut metus. Sed feugiat tellus et tortor iaculis auctor. Nunc vel metus lobortis metus egestas tincidunt a vitae metus. Integer ultricies, neque eget scelerisque posuere, turpis purus consectetur augue, eget mattis sapien sem at turpis. Sed aliquet porta purus, id semper velit pretium nec. Proin laoreet, dolor vel feugiat fringilla, enim eros vulputate purus, eget fermentum nulla est vitae nulla. Cras vestibulum dignissim metus, ac pellentesque elit iaculis eget. Morbi euismod ipsum sit amet enim facilisis tincidunt.</p>
+</body>
+</html>
